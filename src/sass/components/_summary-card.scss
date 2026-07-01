@@ -1,0 +1,86 @@
+.bl-summary-card {
+  display: flex;
+  height: 100%;
+  border: 0;
+  border-radius: var(--bl-radius-lg);
+  background: var(--bl-surface);
+  box-shadow: var(--bl-shadow-card);
+  min-height: 500px;
+}
+
+.bl-summary-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(28px, 3vw, 36px);
+}
+
+.bl-summary-card__title {
+  margin: 0 0 18px;
+  color: var(--bl-text);
+  font-size: clamp(24px, 2.1vw, 32px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.bl-summary-card__text {
+  max-width: 95%;
+  margin: 0 0 24px;
+  color: var(--bl-text-soft);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.bl-summary-card__footer {
+  margin-top: auto;
+}
+
+.bl-summary-card .bl-price-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #111;
+}
+
+.bl-summary-card .bl-price-value {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 0.95;
+  color: #000;
+}
+
+.bl-summary-card .bl-price-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-content: flex-end;
+}
+
+.bl-summary-card .bl-price-tax {
+  font-size: 14px;
+  line-height: 1.2;
+  color: #111;
+}
+
+.bl-summary-card #vorteile li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bl-summary-card #vorteile .bi {
+  flex: 0 0 auto;
+  line-height: 1;
+  transform: translateY(2px);
+  margin: 0 !important;
+  color: #193674;
+}
+
+.bl-summary-card #vorteile .bi::before {
+  display: block;
+}

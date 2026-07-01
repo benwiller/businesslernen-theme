@@ -1,0 +1,144 @@
+.hero-section {
+  background: #f3f3f3;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.hero-section .container {
+  max-width: 1320px;
+}
+
+.hero-box {
+  background: linear-gradient(90deg, #06112b 0%, #07122d 55%, #07122d 100%);
+  border-bottom-left-radius: 28px;
+  border-bottom-right-radius: 28px;
+  padding: 86px 88px 72px;
+  min-height: 560px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero-title {
+  margin: 0;
+  font-size: clamp(2.6rem, 4.7vw, 4.4rem);
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.hero-title span {
+  color: #6f8fe8;
+}
+
+.hero-text {
+  max-width: 520px;
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.hero-btn {
+  background-color: #6f8fe8;
+  border-color: #6f8fe8;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: 0.6rem;
+  box-shadow: none;
+}
+
+.hero-btn:hover,
+.hero-btn:focus,
+.hero-btn:active {
+  background-color: #6786dd !important;
+  border-color: #6786dd !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (min-width: 992px) {
+  .hero-visual {
+    justify-content: flex-end;
+    padding-right: 18px;
+  }
+  .hero-image {
+    max-width: 520px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .hero-box {
+    padding: 72px 56px 64px;
+  }
+  .hero-title {
+    font-size: clamp(2.4rem, 4vw, 3.8rem);
+  }
+}
+@media (max-width: 991.98px) {
+  .hero-box {
+    padding: 56px 32px 48px;
+    min-height: auto;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 2.8rem;
+  }
+  .hero-text {
+    max-width: 100%;
+    font-size: 1.05rem;
+  }
+  .hero-visual {
+    min-height: auto;
+    margin-top: 10px;
+  }
+  .hero-image {
+    max-width: 420px;
+  }
+}
+@media (max-width: 575.98px) {
+  .hero-box {
+    padding: 42px 22px 36px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+  .hero-title {
+    font-size: 2.1rem;
+    line-height: 1.12;
+  }
+  .hero-text {
+    font-size: 0.98rem;
+  }
+  .hero-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-image {
+    max-width: 300px;
+  }
+}
+
+/*# sourceMappingURL=hero.css.map */

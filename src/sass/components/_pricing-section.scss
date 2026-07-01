@@ -1,0 +1,35 @@
+.bl-pricing {
+  margin-top: 18px;
+  margin-bottom: 22px;
+}
+
+.bl-pricing__label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--bl-text);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.bl-pricing__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.bl-pricing__value {
+  color: #000;
+  font-size: clamp(28px, 2.5vw, 36px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.bl-pricing__tax {
+  color: #111827;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.1;
+}

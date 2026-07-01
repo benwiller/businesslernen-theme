@@ -1,0 +1,25 @@
+.bl-faq .accordion {
+  --bs-accordion-border-color: var(--bl-border);
+  --bs-accordion-border-radius: 14px;
+  --bs-accordion-inner-border-radius: 14px;
+  --bs-accordion-active-bg: #f4f6f8;
+  --bs-accordion-active-color: var(--bl-text);
+  --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.bl-faq .accordion-item {
+  overflow: hidden;
+  border-color: var(--bl-border);
+}
+
+.bl-faq .accordion-button {
+  color: var(--bl-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bl-faq .accordion-body {
+  color: #2d3546;
+  font-size: 14px;
+  line-height: 1.75;
+}

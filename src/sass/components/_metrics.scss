@@ -1,0 +1,32 @@
+.bl-metrics {
+  width: 100%;
+  margin: 0;
+  border-color: var(--bl-border);
+}
+
+.bl-metrics th,
+.bl-metrics td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  font-size: 13px;
+}
+
+.bl-metrics th {
+  color: var(--bl-text);
+  font-weight: 600;
+}
+
+.bl-metrics td {
+  color: #2d3546;
+}
+
+.bl-metrics__score {
+  display: inline-flex;
+  align-items: center;
+  min-width: 48px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #f1f3f6;
+  color: var(--bl-text);
+  font-weight: 700;
+}

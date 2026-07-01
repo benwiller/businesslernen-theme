@@ -1,0 +1,413 @@
+/* Global Admin UI für eigene Custom Admin Menüs */
+
+.bl-admin-wrap {
+    max-width: 1500px;
+}
+
+.bl-admin-wrap h1 {
+    margin-bottom: 18px;
+}
+
+/* Tabs */
+
+.bl-admin-tabs {
+    display: flex;
+    gap: 24px;
+    margin: 0 0 18px;
+    padding: 0;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.bl-admin-tab {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 0 11px;
+    margin: 0;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1d2327;
+    border-bottom: 3px solid transparent;
+    box-shadow: none;
+    line-height: 1.4;
+}
+
+.bl-admin-tab:hover,
+.bl-admin-tab:focus {
+    color: var(--wp-admin-theme-color, #2271b1);
+    box-shadow: none;
+}
+
+.bl-admin-tab-active {
+    color: var(--wp-admin-theme-color, #2271b1);
+    border-bottom-color: var(--wp-admin-theme-color, #2271b1);
+}
+
+/* Filter */
+
+.bl-admin-filter {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 0 18px;
+}
+
+.bl-admin-filter label {
+    margin: 0;
+}
+
+.bl-admin-filter select,
+.bl-admin-filter input[type="text"],
+.bl-admin-filter input[type="number"] {
+    min-height: 36px;
+}
+
+.bl-admin-filter .button {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.bl-admin-filter details {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.bl-admin-filter summary {
+    cursor: pointer;
+    font-weight: 600;
+    width: max-content;
+}
+
+.bl-admin-filter details[open] summary {
+    margin-bottom: 10px;
+}
+
+/* KPI Reihe */
+
+.bl-admin-kpis {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+    margin: 0 0 18px;
+    align-items: stretch;
+}
+
+.bl-admin-kpis-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.bl-admin-kpis-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.bl-admin-kpis-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bl-admin-kpi.card,
+.bl-admin-card.card {
+    max-width: none;
+    min-width: 0;
+}
+
+.bl-admin-kpi.card {
+    width: 100%;
+    margin: 0;
+    padding: 18px 24px;
+    min-height: 92px;
+    box-sizing: border-box;
+}
+
+.bl-admin-kpi strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #646970;
+    margin: 0 0 8px;
+}
+
+.bl-admin-kpi span {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #1d2327;
+}
+
+.bl-admin-kpi small {
+    display: block;
+    margin-top: 7px;
+    color: #646970;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+/* Cards */
+
+.bl-admin-card.card {
+    width: 100%;
+    margin: 0 0 18px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.bl-admin-card h2,
+.bl-admin-card h3 {
+    margin: 0 0 16px;
+}
+
+.bl-admin-card p:first-child {
+    margin-top: 0;
+}
+
+.bl-admin-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Grids */
+
+.bl-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 0 0 18px;
+    align-items: start;
+}
+
+.bl-admin-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bl-admin-grid-full {
+    grid-column: 1 / -1;
+}
+
+/* Tabellen */
+
+.bl-admin-card .widefat {
+    margin-top: 0;
+}
+
+.bl-admin-card .widefat th,
+.bl-admin-card .widefat td {
+    padding: 12px 14px;
+    vertical-align: top;
+}
+
+.bl-admin-card .widefat th {
+    font-weight: 600;
+}
+
+.bl-admin-card .widefat ul {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Form Felder */
+
+.bl-admin-field {
+    margin-bottom: 16px;
+}
+
+.bl-admin-field:last-child {
+    margin-bottom: 0;
+}
+
+.bl-admin-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.bl-admin-field input[type="text"],
+.bl-admin-field input[type="url"],
+.bl-admin-field input[type="number"],
+.bl-admin-field select,
+.bl-admin-field textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+.bl-admin-help {
+    display: block;
+    margin-top: 6px;
+    color: #646970;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.bl-admin-checks label {
+    display: inline-block;
+    font-weight: 400;
+    margin-right: 14px;
+    margin-bottom: 8px;
+}
+
+/* Details */
+
+.bl-admin-details {
+    margin: 0 0 18px;
+}
+
+.bl-admin-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    width: max-content;
+}
+
+.bl-admin-details[open] summary {
+    margin-bottom: 16px;
+}
+
+/* Charts */
+
+.bl-admin-chart-box {
+    height: 220px;
+    position: relative;
+}
+
+.bl-admin-line-box {
+    height: 240px;
+    position: relative;
+}
+
+.bl-admin-card canvas {
+    max-width: 100%;
+}
+
+/* Sonstiges */
+
+.bl-admin-muted {
+    color: #646970;
+}
+
+.bl-admin-small {
+    font-size: 12px;
+    color: #646970;
+}
+
+.bl-admin-url-box {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    padding: 12px;
+    word-break: break-word;
+    margin-top: 12px;
+}
+
+.bl-admin-inline-note {
+    margin: 0 0 14px;
+    color: #646970;
+}
+
+/* Task Badges */
+
+.bl-tasks-badge {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.bl-tasks-high {
+    background: #ffe9e9;
+    color: #b32d2e;
+}
+
+.bl-tasks-medium {
+    background: #fff8e5;
+    color: #996800;
+}
+
+.bl-tasks-low {
+    background: #edfaef;
+    color: #008a20;
+}
+
+/* Link Analytics Badges */
+
+.bl-lc-badge {
+    display: inline-block;
+    padding: 3px 7px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.bl-lc-badge-sales {
+    background: #e7f3ff;
+    color: #135e96;
+}
+
+.bl-lc-badge-checkout {
+    background: #ffe9e9;
+    color: #b32d2e;
+}
+
+.bl-lc-copy {
+    font-family: monospace;
+    font-size: 12px;
+    word-break: break-all;
+}
+
+/* Responsive */
+
+@media (max-width: 1300px) {
+    .bl-admin-kpis,
+    .bl-admin-kpis-5,
+    .bl-admin-kpis-4,
+    .bl-admin-kpis-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .bl-admin-grid,
+    .bl-admin-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 782px) {
+    .bl-admin-wrap {
+        max-width: none;
+    }
+
+    .bl-admin-tabs {
+        gap: 16px;
+        overflow-x: auto;
+        margin-bottom: 16px;
+    }
+
+    .bl-admin-filter {
+        align-items: stretch;
+        margin-bottom: 16px;
+    }
+
+    .bl-admin-kpis,
+    .bl-admin-kpis-5,
+    .bl-admin-kpis-4,
+    .bl-admin-kpis-3 {
+        grid-template-columns: 1fr;
+        margin-bottom: 16px;
+    }
+
+    .bl-admin-card.card,
+    .bl-admin-kpi.card {
+        padding: 18px;
+    }
+
+    .bl-admin-grid {
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .bl-admin-chart-box {
+        height: 210px;
+    }
+
+    .bl-admin-line-box {
+        height: 220px;
+    }
+}

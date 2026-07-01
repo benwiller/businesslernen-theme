@@ -1,0 +1,29 @@
+.nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+  color: white;
+  background-color: var(--bl-primary);
+  border-color: var(--bl-primary);
+}
+
+.nav-tabs .nav-link {
+  margin-bottom: calc(-1 * var(--bs-nav-tabs-border-width));
+  border: var(--bs-nav-tabs-border-width) solid transparent;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.nav-link, .nav-link:hover {
+  padding: 10px 20px;
+  color: var(--bl-primary);
+}
+
+.tab-content .tab-pane {
+  &:focus,
+  &:focus-visible {
+    outline: 0;
+  }
+}
+
+.tab-content .tab-pane:focus-visible {
+  border-radius: 0;
+  box-shadow: none;
+}

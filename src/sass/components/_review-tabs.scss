@@ -1,0 +1,70 @@
+.bl-tabs {
+  margin-top: 36px;
+  border-bottom: 1px solid var(--bl-border);
+}
+
+.bl-tabs__list {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  list-style: none;
+}
+
+.bl-tabs__item {
+  margin: 0;
+}
+
+.bl-tabs__button {
+  min-width: 92px;
+  min-height: 34px;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 7px 7px 0 0;
+  background: transparent;
+  color: var(--bl-text);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.bl-tabs__button:hover {
+  background: #f1f3f6;
+  color: #000;
+}
+
+.bl-tabs__button.active {
+  background: var(--bl-dark);
+  color: #fff;
+}
+
+.bl-tabs__button:focus-visible {
+  outline: 3px solid rgba(14, 21, 38, 0.18);
+  outline-offset: 2px;
+}
+
+.bl-tab-content {
+  margin-top: 32px;
+}
+
+.bl-tab-pane:focus {
+  outline: none;
+}
+
+@media (max-width: 575.98px) {
+  .bl-tabs__list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .bl-tabs__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bl-tabs__button {
+    white-space: nowrap;
+  }
+}

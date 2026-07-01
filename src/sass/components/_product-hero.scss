@@ -1,0 +1,12 @@
+.bl-product-hero {
+  display: grid;
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (min-width: 992px) {
+  .bl-product-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(390px, 0.95fr);
+    gap: clamp(32px, 4vw, 48px);
+  }
+}
